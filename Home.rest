@@ -1,4 +1,4 @@
-Some older (mostly before 2011) projects over the last years.
+Some older (mostly before 2011) projects over the last years
 
 * Some more `documentation`_ on my home page
 * My `resume`_ (.pdf), `linkedin`_, `Write to me`_ 
