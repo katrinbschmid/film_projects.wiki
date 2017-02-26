@@ -1,6 +1,3 @@
-=====
-Welcome
-=====
 Some older (mostly before 2011) projects over the last years.
 Moved to git now since I dont use mercurial much anymore
 
@@ -57,21 +54,6 @@ Houdini
    :alt: alternate text
    :target: http://lo-motion.de/shader.html#ks_Road
 
-CUDA (2011)
--------
-* `Screen space motion blur on the gpu`_, C++, windows
-.. image:: http://lo-motion.de/ship.jpg
-   :width: 150
-   :alt: alternate text
-   :target: http://lo-motion.de/CUDA1.html
-
-OpenGl (2010)
---------
-* Simple generic fbo `particle system`_, C ++, windows 
-.. image:: http://lo-motion.de/img/psystem.jpg
-   :width: 150
-   :alt: alternate text
-   :target: http://lo-motion.de/openGl.html
 
 Nuke (2011)
 --------
@@ -88,10 +70,6 @@ Renderman (2009/10)
    :width: 150
    :alt: alternate text
    :target: http://lo-motion.de/shader.html#soapBubble
-
-SPSS, Statistics (2012)
--------
-* `Statistical analysis`_ of demographics data to find the best location for a new restaurant (.pdf)
 
 .. _Terrain constrained: https://bitbucket.org/katisss/projects/src/a720d4bc0375ba459233b070d2778c748ae781e6/Maya/plugins/terrain_constraint_maya_plugin/?at=default
 .. _soap bubble shader: https://bitbucket.org/katisss/projects/src/tip/Renderman/Shader/soapBubble?at=default	
