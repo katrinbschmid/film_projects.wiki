@@ -2,8 +2,13 @@ Some older (mostly before 2011) projects over the last years.
 
 * Some more `documentation`_ on my home page
 * My `resume`_ (.pdf), `linkedin`_, `Write to me`_ 
-* I have also deleted all Maya mel scripts here, some are still on `creativecrash.com`_ 
 
+Maya
+--------
+* `Terrain constrained`_ for Maya, C++ 
+Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the view port.
+   * Last tested with Maya 2015.
+   * Includes test scene up in test/data and visual studio project
 .. image:: http://lo-motion.de/img/TerrainConstraint_screengrab.jpg
    :width: 150
    :alt: alternate text
