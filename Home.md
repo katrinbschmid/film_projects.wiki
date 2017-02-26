@@ -2,7 +2,7 @@ Some older (mostly before 2011) projects over the last years
 *   Some more documentation on my home page
 *     My resume (.pdf), linkedin, Write to me
 
-Maya
+## Maya
 
     Terrain constrained for Maya, C++
 
@@ -16,15 +16,14 @@ Paintable smooth deformer for Maya, C ++
     Cell noise texture for Maya, python API
     TextureChecker for Kickstand openPipeline (2009) or "plain Maya", pyQT gui
 
-Houdini
+## Houdini
 
     Technodolly camera crane data translator (command line), User docs (.pdf)
     Mantra procedural (2010)
-
    VEX Shading procedural road
+http://lo-motion.de/img/dolly.jpg
 
-
-Nuke (2011)
+## Nuke (2011)
    Cell noise node, C ++
 
 
