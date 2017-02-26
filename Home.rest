@@ -2,7 +2,7 @@ Some older (mostly before 2011) projects over the last years.
 
 * Some more `documentation`_ on my home page
 * My `resume`_ (.pdf), `linkedin`_, `Write to me`_ 
-* I have also deleted all Maya mel scripts here, they were old (mostly before 2009) and unsupported for a while. Some are still on `creativecrash.com`_ 
+* I have also deleted all Maya mel scripts here, some are still on `creativecrash.com`_ 
 
 Maya
 --------
