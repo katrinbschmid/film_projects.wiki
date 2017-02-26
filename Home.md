@@ -5,11 +5,10 @@ Some older (mostly before 2011) projects over the last years
 ## Maya
 
     Terrain constrained for Maya, C++
-
 Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the viewport.
-
         Last tested with Maya 2015.
         Includes test scene up in test/data and visual studio project
+![terrain](http://lo-motion.de/img/TerrainConstraint_screengrab.jpg)
 
 Paintable smooth deformer for Maya, C ++
         There is also a version of my deformer on https://github.com/davidrbehrens/maya
@@ -21,13 +20,12 @@ Paintable smooth deformer for Maya, C ++
     Technodolly camera crane data translator (command line), User docs (.pdf)
     Mantra procedural (2010)
    VEX Shading procedural road
-http://lo-motion.de/img/dolly.jpg
-
+![dolly](http://lo-motion.de/img/dolly.jpg)
 ## Nuke (2011)
    Cell noise node, C ++
 
 
-Renderman (2009/10)
+## Renderman (2009/10)
     Simple soap bubble shader, RSL
 ![bubble](http://lo-motion.de/img/sBubble.jpg)
 
