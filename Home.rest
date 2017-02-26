@@ -1,0 +1,117 @@
+=====
+Welcome
+=====
+Some older (mostly before 2011) projects over the last years.
+Moved to git now since I dont use mercurial much anymore
+
+* Some more `documentation`_ on my home page
+* My `resume`_ (.pdf), `linkedin`_, `Write to me`_ 
+* I have also deleted all Maya mel scripts here, they were old (mostly before 2009) and unsupported for a while. Some are still on `creativecrash.com`_ 
+
+
+Overview
+--------
+Graphics
+--------
+Maya
+--------
+* `Terrain constrained`_ for Maya, C++ 
+Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the viewport.
+   * Last tested with Maya 2015.
+   * Includes test scene up in test/data and visual studio project
+
+
+.. image:: http://lo-motion.de/img/TerrainConstraint_screengrab.jpg
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/api_maya.html#ks_terrain
+
+
+* `Paintable smooth deformer`_ for Maya, C ++
+   There is also a version of this deformer on github maintained by david behren target https://github.com/davidrbehrens/maya
+.. image:: http://lo-motion.de/img/def.jpg 
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/api.html#ks_mantra
+
+
+* `Cell noise texture`_  for Maya, python API
+* `TextureChecker`_  for Kickstand openPipeline (2009) or "plain Maya", pyQT gui 
+
+Houdini  
+--------
+* Technodolly camera crane `data translator`_ (command line), `User docs`_ (.pdf)
+.. image:: http://www.lo-motion.de/img/dolly.jpg
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/api.html
+
+* `Mantra procedural`_  (2010)
+.. image:: http://lo-motion.de/img/star.jpg
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/api.html#ks_mantra
+* `VEX Shading`_   procedural road
+.. image:: http://lo-motion.de/img/env.jpg
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/shader.html#ks_Road
+
+CUDA (2011)
+-------
+* `Screen space motion blur on the gpu`_, C++, windows
+.. image:: http://lo-motion.de/ship.jpg
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/CUDA1.html
+
+OpenGl (2010)
+--------
+* Simple generic fbo `particle system`_, C ++, windows 
+.. image:: http://lo-motion.de/img/psystem.jpg
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/openGl.html
+
+Nuke (2011)
+--------
+* `Cell noise node`_, C ++
+.. image:: http://lo-motion.de/img/cell.jpg
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/api.html#ks_celln
+
+Renderman (2009/10)
+--------
+* Simple `soap bubble shader`_, RSL
+.. image:: http://lo-motion.de/img/sBubble.jpg
+   :width: 150
+   :alt: alternate text
+   :target: http://lo-motion.de/shader.html#soapBubble
+
+SPSS, Statistics (2012)
+-------
+* `Statistical analysis`_ of demographics data to find the best location for a new restaurant (.pdf)
+
+.. _Terrain constrained: https://bitbucket.org/katisss/projects/src/a720d4bc0375ba459233b070d2778c748ae781e6/Maya/plugins/terrain_constraint_maya_plugin/?at=default
+.. _soap bubble shader: https://bitbucket.org/katisss/projects/src/tip/Renderman/Shader/soapBubble?at=default	
+.. _Write to me: katisss@gmx.de
+.. _XGetopt_mod: https://bitbucket.org/katisss/projects/src/tip/XGetopt_mod?at=default
+.. _case study https://bitbucket.org/katisss/projects/src/tip/UML/UML_INFO5001.pdf?at=default#
+.. _documentation: http://www.lo-motion.de
+.. _linkedin: http://de.linkedin.com/in/katrinschmid
+.. _case study: https://bitbucket.org/katisss/projects/src/tip/UML/Group1_Ass1_INFO5001.pdf?at=default#
+.. _resume: http://www.lo-motion.de/cv_engl.pdf
+.. _Paintable smooth deformer: https://bitbucket.org/katisss/projects/src/tip/Maya/plugins/deformer?at=default
+.. _Cell noise node: https://bitbucket.org/katisss/projects/src/tip/Nuke/Plugins/cellNoise?at=default
+.. _particle system: https://bitbucket.org/katisss/projects/src/tip/OpenGl/FBO_Particle?at=default 
+.. _Statistical analysis: https://bitbucket.org/katisss/projects/src/tip/SPSS?at=default
+.. _TextureChecker: https://bitbucket.org/katisss/projects/src/tip/Maya/scripts/python/TextureChecker?at=default
+.. _Screen space motion blur on the gpu: https://bitbucket.org/katisss/projects/src/tip/CUDA/motionblur?at=default
+.. _User docs: https://bitbucket.org/katisss/projects/src/tip/Houdini/python/cgiToChan_doc.pdf?at=default#
+.. _data translator: https://bitbucket.org/katisss/projects/src/tip/Houdini/python?at=default  
+.. _creativecrash.com: http://www.creativecrash.com/users/katisss/contributions
+.. _Mantra procedural: https://bitbucket.org/katisss/projects/src/tip/Houdini/python?at=default 
+.. _Paintable smooth deformer: https://bitbucket.org/katisss/projects/src/tip/Maya/plugins/deformer?at=default
+.. _VEX Shading: http://lo-motion.de/shader.html#ks_Road
+.. _Cell noise texture: https://bitbucket.org/katisss/projects/src/tip/Maya/plugins/texture?at=default
