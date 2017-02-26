@@ -10,17 +10,17 @@ Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the view
         Includes test scene up in test/data and visual studio project
 ![terrain](http://lo-motion.de/img/TerrainConstraint_screengrab.jpg)
 
-Paintable smooth deformer for Maya, C ++
-        There is also a version of my deformer on https://github.com/davidrbehrens/maya
-    Cell noise texture for Maya, python API
-    TextureChecker for Kickstand openPipeline (2009) or "plain Maya", pyQT gui
+### Paintable smooth deformer for Maya, C ++
+    There is also a version of my deformer on https://github.com/davidrbehrens/maya
+### Cell noise texture for Maya, python API
+### TextureChecker for Kickstand openPipeline (2009) or "plain Maya", pyQT gui
 
 ## Houdini
-
-    Technodolly camera crane data translator (command line), User docs (.pdf)
-    Mantra procedural (2010)
-   VEX Shading procedural road
+###  Technodolly camera crane data translator (command line), User docs (.pdf)
 ![dolly](http://lo-motion.de/img/dolly.jpg)
+###    Mantra procedural (2010)
+###    VEX Shading procedural road
+
 ## Nuke (2011)
    Cell noise node, C ++
 
