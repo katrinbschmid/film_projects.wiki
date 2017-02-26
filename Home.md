@@ -8,7 +8,7 @@ Some older (mostly before 2011) projects over the last years
 Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the viewport.
         Last tested with Maya 2015.
         Includes test scene up in test/data and visual studio project
-![terrain](http://lo-motion.de/img/TerrainConstraint_screengrab.jpg)
+<a href="url"><img src="(http://lo-motion.de/img/TerrainConstraint_screengrab.jpg" align="left" height="48" width="48" ></a>
 
 ### Paintable smooth deformer for Maya, C ++
     There is also a version of my deformer on https://github.com/davidrbehrens/maya
