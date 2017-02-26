@@ -79,17 +79,17 @@ Renderman (2009/10)
 .. _documentation: http://www.lo-motion.de/api_maya.html
 .. _linkedin: http://de.linkedin.com/in/katrinschmid
 .. _case study: https://bitbucket.org/katisss/projects/src/tip/UML/Group1_Ass1_INFO5001.pdf?at=default#
-.. _resume: http://www.lo-motion.de/cv_engl.pdf
+.. _resume: http://www.lo-motion.de/cv_kschmid.pdf
 .. _Paintable smooth deformer: https://bitbucket.org/katisss/projects/src/tip/Maya/plugins/deformer?at=default
 .. _Cell noise node: https://bitbucket.org/katisss/projects/src/tip/Nuke/Plugins/cellNoise?at=default
 .. _particle system: https://bitbucket.org/katisss/projects/src/tip/OpenGl/FBO_Particle?at=default 
 .. _Statistical analysis: https://bitbucket.org/katisss/projects/src/tip/SPSS?at=default
-.. _TextureChecker: https://bitbucket.org/katisss/projects/src/tip/Maya/scripts/python/TextureChecker?at=default
+.. _TextureChecker:  https://github.com/katrinbschmid/film_projects/Maya/scripts/python/TextureChecker
 .. _Screen space motion blur on the gpu: https://bitbucket.org/katisss/projects/src/tip/CUDA/motionblur?at=default
-.. _User docs: https://bitbucket.org/katisss/projects/src/tip/Houdini/python/cgiToChan_doc.pdf?at=default#
-.. _data translator: https://bitbucket.org/katisss/projects/src/tip/Houdini/python?at=default  
+.. _User docs:  https://github.com/katrinbschmid/film_projects/Houdini/python/cgiToChan_doc.pdf
+.. _data translator:  https://github.com/katrinbschmid/film_projects//Houdini/pytho  
 .. _creativecrash.com: http://www.creativecrash.com/users/katisss/contributions
-.. _Mantra procedural: https://bitbucket.org/katisss/projects/src/tip/Houdini/python?at=default 
+.. _Mantra procedural: https://github.com/katrinbschmid/film_projects/tree/master/Houdini/dso/mantra
 .. _Paintable smooth deformer: https://bitbucket.org/katisss/projects/src/tip/Maya/plugins/deformer?at=default
 .. _VEX Shading: http://lo-motion.de/shader.html#ks_Road
 .. _Cell noise texture: https://bitbucket.org/katisss/projects/src/tip/Maya/plugins/texture?at=default
