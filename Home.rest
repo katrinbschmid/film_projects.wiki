@@ -67,7 +67,7 @@ Renderman (2009/10)
 
 .. _Terrain constrained: https://github.com/katrinbschmid/film_projects/tree/master/Maya/plugins/terrain_constraint_maya_plugin
 .. _soap bubble shader: https://github.com/katrinbschmid/film_projects/Renderman/Shader/soapBubble
-.. _Write to me: katisss@gmx.de
+.. _Write to me: kabischmid@gmail.com
 .. _XGetopt_mod: https://github.com/katrinbschmid/film_projects//XGetopt_mod
 .. _case study https://github.com/katrinbschmid/film_projects//UML/UML_INFO5001.pdf
 .. _documentation: http://www.lo-motion.de/api_maya.html
