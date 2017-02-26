@@ -4,11 +4,6 @@ Some older (mostly before 2011) projects over the last years.
 * My `resume`_ (.pdf), `linkedin`_, `Write to me`_ 
 * I have also deleted all Maya mel scripts here, they were old (mostly before 2009) and unsupported for a while. Some are still on `creativecrash.com`_ 
 
-
-Overview
---------
-Graphics
---------
 Maya
 --------
 * `Terrain constrained`_ for Maya, C++ 
