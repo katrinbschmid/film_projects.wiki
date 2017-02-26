@@ -76,7 +76,7 @@ Renderman (2009/10)
 .. _Write to me: katisss@gmx.de
 .. _XGetopt_mod: https://bitbucket.org/katisss/projects/src/tip/XGetopt_mod?at=default
 .. _case study https://bitbucket.org/katisss/projects/src/tip/UML/UML_INFO5001.pdf?at=default#
-.. _documentation: http://www.lo-motion.de
+.. _documentation: http://www.lo-motion.de/api_maya.html
 .. _linkedin: http://de.linkedin.com/in/katrinschmid
 .. _case study: https://bitbucket.org/katisss/projects/src/tip/UML/Group1_Ass1_INFO5001.pdf?at=default#
 .. _resume: http://www.lo-motion.de/cv_engl.pdf
