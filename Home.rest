@@ -71,24 +71,24 @@ Renderman (2009/10)
    :target: http://lo-motion.de/shader.html#soapBubble
 
 .. _Terrain constrained: https://github.com/katrinbschmid/film_projects/tree/master/Maya/plugins/terrain_constraint_maya_plugin
-.. _soap bubble shader: https://github.com/katrinbschmid/film_projects/Renderman/Shader/soapBubble?at=default	
+.. _soap bubble shader: https://github.com/katrinbschmid/film_projects/Renderman/Shader/soapBubble
 .. _Write to me: katisss@gmx.de
-.. _XGetopt_mod: https://github.com/katrinbschmid/film_projects//XGetopt_mod?at=default
-.. _case study https://github.com/katrinbschmid/film_projects//UML/UML_INFO5001.pdf?at=default#
+.. _XGetopt_mod: https://github.com/katrinbschmid/film_projects//XGetopt_mod
+.. _case study https://github.com/katrinbschmid/film_projects//UML/UML_INFO5001.pdf
 .. _documentation: http://www.lo-motion.de/api_maya.html
 .. _linkedin: http://de.linkedin.com/in/katrinschmid
-.. _case study: https://bitbucket.org/katisss/projects/src/tip/UML/Group1_Ass1_INFO5001.pdf?at=default#
+.. _case study: https://bitbucket.org/katisss/projects/src/tip/UML/Group1_Ass1_INFO5001.pdf
 .. _resume: http://www.lo-motion.de/cv_kschmid.pdf
-.. _Paintable smooth deformer: https://github.com/katrinbschmid/film_projects/Maya/plugins/deformer?at=default
-.. _Cell noise node: https://github.com/katrinbschmid/film_projects/Nuke/Plugins/cellNoise?at=default
-.. _particle system: https://github.com/katrinbschmid/film_projects/OpenGl/FBO_Particle?at=default 
+.. _Paintable smooth deformer: https://github.com/katrinbschmid/film_projects/Maya/plugins/deformer
+.. _Cell noise node: https://github.com/katrinbschmid/film_projects/Nuke/Plugins/cellNoise
+.. _particle system: https://github.com/katrinbschmid/film_projects/OpenGl/FBO_Particle 
 .. _Statistical analysis: https://bitbucket.org/katisss/projects/src/tip/SPSS?at=default
 .. _TextureChecker:  https://github.com/katrinbschmid/film_projects/Maya/scripts/python/TextureChecker
-.. _Screen space motion blur on the gpu: https://bitbucket.org/katisss/projects/src/tip/CUDA/motionblur?at=default
+.. _Screen space motion blur on the gpu: https://bitbucket.org/katisss/projects/src/tip/CUDA/motionblur
 .. _User docs:  https://github.com/katrinbschmid/film_projects/Houdini/python/cgiToChan_doc.pdf
 .. _data translator:  https://github.com/katrinbschmid/film_projects//Houdini/pytho  
 .. _creativecrash.com: http://www.creativecrash.com/users/katisss/contributions
 .. _Mantra procedural: https://github.com/katrinbschmid/film_projects/tree/master/Houdini/dso/mantra
-.. _Paintable smooth deformer: https://bitbucket.org/katisss/projects/src/tip/Maya/plugins/deformer?at=default
+.. _Paintable smooth deformer: https://bitbucket.org/katisss/projects/src/tip/Maya/plugins/deformer
 .. _VEX Shading: http://lo-motion.de/shader.html#ks_Road
-.. _Cell noise texture: https://github.com/katrinbschmid/film_projects/Maya/plugins/texture?at=default
+.. _Cell noise texture: https://github.com/katrinbschmid/film_projects/Maya/plugins/texture
