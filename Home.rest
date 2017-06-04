@@ -5,7 +5,7 @@ Some older (mostly before 2011) projects over the last years
 
 Maya
 --------
-* `Terrain constrained`_ for Maya, C++ 
+* `High Terrain constraint`_ for Maya, C++ 
 Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the view port.
    * Last tested with Maya 2015.
    * Includes test scene up in test/data and visual studio project
