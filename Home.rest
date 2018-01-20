@@ -1,6 +1,6 @@
 Some older (mostly before 2011) projects over the last years
 
-* Some more `documentation`_ on my home page
+* Some more `documentation`_ on my home page www.katrinschmid.net/filmprojects
 * My `resume`_ (.pdf), `linkedin`_, `Write to me`_ 
 
 Maya
