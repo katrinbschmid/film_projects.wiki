@@ -29,7 +29,7 @@ Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the view
 Houdini  
 --------
 * Technodolly camera crane `data translator`_ (command line), `User docs`_ (.pdf)
-.. image:: http://www.lo-motion.de/img/dolly.jpg
+.. image:: http://katrinschmid.net/wp-content/dolly.jpg
    :width: 150
    :alt: alternate text
    :target: http://lo-motion.de/api.html
