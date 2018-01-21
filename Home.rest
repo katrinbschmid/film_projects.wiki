@@ -70,7 +70,7 @@ Renderman (2009/10)
 .. _documentation: http://www.katrinschmid.net/filmprojects
 .. _linkedin: http://de.linkedin.com/in/katrinschmid
 .. _case study: https://bitbucket.org/katisss/projects/src/tip/UML/Group1_Ass1_INFO5001.pdf
-.. _resume: http://www.lo-motion.de/cv_kschmid.pdf
+.. _resume: http://katrinschmid.net/wp-content/uploads/2018/01/cv_kschmid.pdf
 .. _Paintable smooth deformer: https://github.com/katrinbschmid/film_projects/Maya/plugins/deformer
 .. _Cell noise node: https://github.com/katrinbschmid/film_projects/Nuke/Plugins/cellNoise
 .. _particle system: https://github.com/katrinbschmid/film_projects/OpenGl/FBO_Particle 
