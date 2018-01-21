@@ -9,7 +9,7 @@ Maya
 Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the view port.
    * Last tested with Maya 2015.
    * Includes test scene up in test/data and visual studio project
-.. image:: http://lo-motion.de/img/TerrainConstraint_screengrab.jpg
+.. image:: http://katrinschmid.net/wp-content/uploads/2018/01/TerrainConstraint_screengrab.jpg
    :width: 150
    :alt: alternate text
    :target: http://lo-motion.de/api_maya.html#ks_terrain
@@ -17,7 +17,7 @@ Y-axis terrain constraint that uses Maya’s raytrace api for crowds in the view
 
 * `Paintable smooth deformer`_ for Maya, C ++
    There is also a version of this deformer on github maintained by david behren target https://github.com/davidrbehrens/maya
-.. image:: http://lo-motion.de/img/def.jpg 
+.. image:: http://katrinschmid.net/wp-content/uploads/2018/01/def.jpg 
    :width: 150
    :alt: alternate text
    :target: http://lo-motion.de/api.html#ks_mantra
@@ -35,7 +35,7 @@ Houdini
    :target: http://lo-motion.de/api.html
 
 * `Mantra procedural`_  (2010)
-.. image:: http://lo-motion.de/img/star.jpg
+.. image:: hhttp://katrinschmid.net/wp-content/uploads/2018/01/star.jpg
    :width: 150
    :alt: alternate text
    :target: http://lo-motion.de/api.html#ks_mantra
